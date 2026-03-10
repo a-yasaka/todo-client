@@ -18,7 +18,7 @@ export default function Home() {
 
   const handleSubmit=async (e:React.FormEvent)=>{
     e.preventDefault();
-    const response=await fetch(`${API_URL}}/createTodo`,{
+    const response=await fetch(`${API_URL}/createTodo`,{
       method: "POST",
       headers: {"Content-Type": "application/json"},
       body: JSON.stringify({title: inputRef.current?.value, isCompleted: false}),
